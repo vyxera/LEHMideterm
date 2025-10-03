@@ -1,0 +1,108 @@
+table, th, td {
+    border-style: solid;
+    border-collapse: collapse;
+    padding: 5 5 5;
+    text-align: center;
+    transition: 0.5s;
+    max-width: 1000px;
+    border-color: rgb(227, 227, 227);
+}
+.number {
+    padding: 0 30px;
+}
+th {
+    background-color: rgb(124, 124, 124)
+}
+td {
+    will-change: transform;
+    transform: translateZ(0);
+}
+ td:hover {
+    cursor: pointer;
+    background-color: rgb(234, 234, 234);
+    transform: scale(1.1);
+}
+
+p, h5 {
+    font-weight: 100;
+    color: rgb(0, 0, 0);
+    max-width: 800px;
+}
+
+h5 {
+    margin: 0;
+    padding: 3 0;
+}
+h1 {
+    text-align: center;
+    font-weight: 100;
+    transition: 0.5s;
+    padding: 0;
+    border-color: black;
+    border-style: solid;
+    border-width: 1px;
+    width:fit-content;
+    text-align: center;
+    margin: 0 auto;
+    padding: 5;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+h1:hover {
+    padding: 10px;
+}
+
+h3 {
+    color: rgb(0, 0, 0);
+    padding-left: 10px;
+    padding-right: 0;
+    border-left: 2px solid;
+    border-width: 6px;
+    border-radius: 5px;
+    font-weight: 500;
+    border-color: rgb(124, 124, 124);
+    transition: 0.5s;
+}
+ h3:hover {
+    padding-left: 30px;
+    cursor: pointer;
+    box-shadow: 2 0 0 0 rgb(0, 0, 0);
+ }
+ 
+table {
+    margin-left: 4em;
+}
+p {
+    padding-left: 3em;
+}
+
+div {
+    border-style: solid;
+    border-radius: 4px;
+    width: fit-content;
+    border-width: 1px;
+    padding: 5;
+}
+
+body {
+    background-color: rgb(246, 246, 246);
+}
+
+.source {
+    padding-left: 1.5em;
+    font-weight: 100;
+    font-style: italic;
+}
+
+.justification {
+    font-weight: bold;
+}
+
+.link {
+    padding-left: 3em;
+    transition: 0.2s;
+}
+
+.link:hover {
+    color: rgb(176, 133, 244);
+}
